@@ -1,0 +1,5 @@
+# Prisma generated files
+app/generated/**
+prisma/generated/**
+node_modules/**
+.next/**
